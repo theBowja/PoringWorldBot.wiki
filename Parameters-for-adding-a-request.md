@@ -54,13 +54,13 @@ examples:\
 `-re 10,11,12,13,14,15`
 
 # -slotted, -sl
-one of the following values: **yes/no, y/n, true/false, t/f, 1/0**\
+one of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
 default behavior: any\
 example:\
 `-sl no`
 
 # -broken, -br
-one of the following values: **yes/no, y/n, true/false, t/f, 1/0**\
+one of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
 default behavior: any\
 example:\
 `-br true`
