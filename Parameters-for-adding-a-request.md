@@ -1,20 +1,40 @@
 The following are a list of parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel requested it in. The following are some examples you can learn from:\
-\
-@PoringWorldBot pingmewhen -name eye of dullahan -refine 12\
-@PoringWorldBot pingmewhen -name static shield -en tenacity -el 3,4\
-@PoringWorldBot tellmewhen -ca headwearface -enchant morale -el 2,3,4\
-@PoringWorldBot tellmewhen -ca headweartail -enchant arch\
-@PoringWorldBot tagmewhen -name monocle -refine 3,4 -broken yes -enchant none\
-@PoringWorldBot tagmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no
-
+`@PoringWorldBot pingmewhen -name eye of dullahan -refine 12`\
+`@PoringWorldBot pingmewhen -name static shield -en tenacity -el 3,4`\
+`@PoringWorldBot tellmewhen -category headwearface -enchant morale -el 2,3,4`\
+`@PoringWorldBot tellmewhen -ca headweartail -enchant arch`\
+`@PoringWorldBot tagmewhen -name monocle -refine 3,4 -broken yes -enchant none`\
+`@PoringWorldBot tagmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no`
 
 # -name, -na
 exact string match (copy from poring.world); case-insensitive; whitespace-insensitive\
-default: any\
+default behavior: any name\
 examples:\
--na s t A u N c H R i N g\
--na Anubis ★ card\
--na Lernaean Hydra
+```-na s t A u N c H R i N g```\
+```-na Anubis ★ card```\
+```-na Lernaean Hydra```
+
+# -enchant, -en
+exact string match; case-insensitive; whitespace-insensitive; NO DASHES\
+one of following: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
+default behavior: any enchant or not\
+example:\
+```-en morale```
+
+# -enchantlevel, -el
+comma-separated list of numbers between 0 and 4\
+default behavior: any enchant level\
+example:\
+```-el 4```\
+```-el 3,4```
+
+# -refine, -re
+comma-separated list of numbers between 0 and 15\
+default behavior: any refine level\
+examples:\
+```-re 15```\
+`-re 3,4`
+-re 10,11,12,13,14,15
 
 # -slotted, -sl
 yes/no, y/n, true/false, t/f, 1/0; case-insensitive
@@ -22,13 +42,11 @@ default: any
 example:
 -sl no
 
-# -refine, -re
-string find match, comma-separated list of numbers between 0 and 15
-default behavior (exclude the option): all
-examples:
--re 15
--re 3,4
--re 10,11,12,13,14,15
+# -broken, -br
+yes/no, y/n, true/false, t/f, 1/0; case-insensitive
+default: any
+example:
+-br true
 
 # -stock, -st
 notifies when number of stock matches this number or higher; allows commas
@@ -56,20 +74,6 @@ examples:
 -pl 2000000
 -pl 2,000,000
 
-# -enchant, -en
-exact string match; case-insensitive; whitespace-insensitive; NO DASHES
-one of following: none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight
-default: any
-example:
--en morale
-
-# -enchantlevel, -el
-comma-separated list of numbers between 0 and 4
-default: any enchant level
-example:
--el 4
--el 3,4
-
 # -category, -ca
 exact string match; case-insensitive; whitespace-insensitive; NO DASHES
 one of the follow:
@@ -78,12 +82,6 @@ Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail
 Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear
 Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material
 Card, Blueprint, Mount, Costume, Premium
-
-# -broken, -br
-yes/no, y/n, true/false, t/f, 1/0; case-insensitive
-default: any
-example:
--br true
 
 # -assign, -as, -for
 tag someone in discord
