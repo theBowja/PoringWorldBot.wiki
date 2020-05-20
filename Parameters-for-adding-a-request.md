@@ -1,4 +1,4 @@
-The following are a list of parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in.\
+This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in.\
 \
 The following are some examples you can learn from:\
 `@PoringWorldBot pingmewhen -name eye of dullahan -refine 12`\
