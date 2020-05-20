@@ -8,7 +8,9 @@ The following are some examples you can learn from:\
 `@PoringWorldBot tagmewhen -name monocle -refine 3,4 -broken yes -enchant none`\
 `@PoringWorldBot tagmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no`\
 \
-The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
+The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).\
+
+- [-name, -na](#-name--na)
 
 # -name, -na
 exact string match (copy from poring.world)\
@@ -52,17 +54,17 @@ default behavior: any\
 example:\
 `-br true`
 
-# -stock, -st
-notifies when number of stock matches this number or higher\
-default behavior: 1\
+# -category, -ca
+exact string match\
+one of the follow:\
+**Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**\
+**Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**\
+**Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**\
+**Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**\
+**Card, Blueprint, Mount, Costume, Premium**\
+default behavior: any category\
 example:\
-`-st 2`
-
-# -buyer, -buyers, -bu
-notifies when number of buyers matches this number or higher; allows commas\
-default behavior: 0\
-example:
-`-bu 100`
+`-ca headweartail`
 
 # -pricehigher, -ph
 notifies when price matches this number or higher; allows commas\
@@ -78,17 +80,17 @@ examples:\
 `-pl 2000000`\
 `-pl 2,000,000`
 
-# -category, -ca
-exact string match\
-one of the follow:\
-**Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**\
-**Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**\
-**Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**\
-**Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**\
-**Card, Blueprint, Mount, Costume, Premium**\
-default behavior: any category\
+# -stock, -st
+notifies when number of stock matches this number or higher\
+default behavior: 1\
 example:\
-`-ca headweartail`
+`-st 2`
+
+# -buyer, -buyers, -bu
+notifies when number of buyers matches this number or higher; allows commas\
+default behavior: 0\
+example:
+`-bu 100`
 
 # -assign, -as, -for
 tag a person or a role in discord and assign this request to them\
