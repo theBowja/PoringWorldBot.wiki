@@ -1,11 +1,19 @@
-CONSTRAINT RULES
+The following are a list of parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel requested it in. The following are some examples you can learn from:\
+\
+@PoringWorldBot pingmewhen -name eye of dullahan -refine 12\
+@PoringWorldBot pingmewhen -name static shield -en tenacity -el 3,4\
+@PoringWorldBot pingmewhen -ca headwearface -enchant morale -el 2,3,4\
+@PoringWorldBot pingmewhen -ca headweartail -enchant arch\
+@PoringWorldBot pingmewhen -name monocle -refine 3,4 -broken yes -enchant none\
+@PoringWorldBot pingmewhen -name rune boots -refine 1,2,3,4 -broken true -enchant none -slotted no
+
 
 # -name, -na
-exact string match (copy from poring.world); case-insensitive; whitespace-insensitive
-default: anything
-examples:
--na s t A u N c H R i N g
--na Anubis ★ card
+exact string match (copy from poring.world); case-insensitive; whitespace-insensitive\
+default: any\
+examples:\
+-na s t A u N c H R i N g\
+-na Anubis ★ card\
 -na Lernaean Hydra
 
 # -slotted, -sl
@@ -84,11 +92,4 @@ default: you
 example:
 -assign @Lovyrn
 
-# final examples
-@PoringWorldBot pingmewhen -name eye of dullahan -refine 12
-@PoringWorldBot pingmewhen -name static shield -en tenacity -el 3,4
-@PoringWorldBot pingmewhen -ca headwearface -enchant morale -el 2,3,4
-@PoringWorldBot pingmewhen -ca headweartail -enchant arch
-@PoringWorldBot pingmewhen -name monocle -refine 3,4 -broken yes -enchant none
-@PoringWorldBot pingmewhen -name rune boots -refine 1,2,3,4 -broken true -enchant none -slot 0
 
