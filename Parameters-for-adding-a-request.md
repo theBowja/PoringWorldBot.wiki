@@ -8,7 +8,7 @@ The following are some examples you can learn from:\
 `@PoringWorldBot tagmewhen -name monocle -refine 3,4 -broken yes -enchant none`\
 `@PoringWorldBot tagmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no`\
 \
-The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).\
+The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
 
 - [-name, -na](#-name--na)
 - [-enchant, -en](#-enchant--en)
