@@ -2,10 +2,10 @@ The following are a list of parameters you can add to refine your request. Once 
 \
 @PoringWorldBot pingmewhen -name eye of dullahan -refine 12\
 @PoringWorldBot pingmewhen -name static shield -en tenacity -el 3,4\
-@PoringWorldBot pingmewhen -ca headwearface -enchant morale -el 2,3,4\
-@PoringWorldBot pingmewhen -ca headweartail -enchant arch\
-@PoringWorldBot pingmewhen -name monocle -refine 3,4 -broken yes -enchant none\
-@PoringWorldBot pingmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no
+@PoringWorldBot tellmewhen -ca headwearface -enchant morale -el 2,3,4\
+@PoringWorldBot tellmewhen -ca headweartail -enchant arch\
+@PoringWorldBot tagmewhen -name monocle -refine 3,4 -broken yes -enchant none\
+@PoringWorldBot tagmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no
 
 
 # -name, -na
