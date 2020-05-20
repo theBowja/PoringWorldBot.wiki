@@ -11,6 +11,17 @@ The following are some examples you can learn from:\
 The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).\
 
 - [-name, -na](#-name--na)
+- [-enchant, -en](#-enchant--en)
+- [-enchantlevel, -el](#-enchantlevel--el)
+- [-refine, -re](#-refine--re)
+- [-slotted, -sl](#-slotted--sl)
+- [-broken, -br](#-broken--br)
+- [-category, -ca](#-category--ca)
+- [-pricehigher, -ph](#-pricehigher--ph)
+- [-pricelower, -pl](#-pricelower--pl)
+- [-stock, -st](#-stock--st)
+- [-buyer, -buyers, -bu](#-buyer--buyers--bu)
+- [-assign, -as, -for](#-assign--as--for)
 
 # -name, -na
 exact string match (copy from poring.world)\
