@@ -1,93 +1,101 @@
-The following are a list of parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel requested it in. The following are some examples you can learn from:\
+The following are a list of parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in.\
+\
+The following are some examples you can learn from:\
 `@PoringWorldBot pingmewhen -name eye of dullahan -refine 12`\
 `@PoringWorldBot pingmewhen -name static shield -en tenacity -el 3,4`\
 `@PoringWorldBot tellmewhen -category headwearface -enchant morale -el 2,3,4`\
 `@PoringWorldBot tellmewhen -ca headweartail -enchant arch`\
 `@PoringWorldBot tagmewhen -name monocle -refine 3,4 -broken yes -enchant none`\
-`@PoringWorldBot tagmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no`
+`@PoringWorldBot tagmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no`\
+\
+The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
 
 # -name, -na
-exact string match (copy from poring.world); case-insensitive; whitespace-insensitive\
+exact string match (copy from poring.world)\
 default behavior: any name\
 examples:\
-```-na s t A u N c H R i N g```\
-```-na Anubis ★ card```\
-```-na Lernaean Hydra```
+`-na s t A u N c H R i N g`\
+`-na Anubis ★ card`\
+`-na Lernaean Hydra`
 
 # -enchant, -en
-exact string match; case-insensitive; whitespace-insensitive; NO DASHES\
-one of following: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
+exact string match\
+one of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
 default behavior: any enchant or not\
 example:\
-```-en morale```
+`-en morale`
 
 # -enchantlevel, -el
-comma-separated list of numbers between 0 and 4\
+comma-separated list of numbers between **0** and **4**\
 default behavior: any enchant level\
 example:\
-```-el 4```\
-```-el 3,4```
+`-el 4`\
+`-el 3,4`
 
 # -refine, -re
-comma-separated list of numbers between 0 and 15\
+comma-separated list of numbers between **0** and **15**\
 default behavior: any refine level\
 examples:\
-```-re 15```\
-`-re 3,4`
--re 10,11,12,13,14,15
+`-re 15`\
+`-re 3,4`\
+`-re 10,11,12,13,14,15`
 
 # -slotted, -sl
-yes/no, y/n, true/false, t/f, 1/0; case-insensitive
-default: any
-example:
--sl no
+one of the following values: **yes/no, y/n, true/false, t/f, 1/0**\
+default behavior: any\
+example:\
+`-sl no`
 
 # -broken, -br
-yes/no, y/n, true/false, t/f, 1/0; case-insensitive
-default: any
-example:
--br true
+one of the following values: **yes/no, y/n, true/false, t/f, 1/0**\
+default behavior: any\
+example:\
+`-br true`
 
 # -stock, -st
-notifies when number of stock matches this number or higher; allows commas
-default: 1
-example:
--st 2
+notifies when number of stock matches this number or higher\
+default behavior: 1\
+example:\
+`-st 2`
 
 # -buyer, -buyers, -bu
-notifies when number of buyers matches this number or higher; allows commas
-default: 0
+notifies when number of buyers matches this number or higher; allows commas\
+default behavior: 0\
 example:
--bu 100
+`-bu 100`
 
 # -pricehigher, -ph
-notifies when price matches this number or higher; allows commas
-default: 0
-examples:
--ph 1000000
--ph 1,000,000
+notifies when price matches this number or higher; allows commas\
+default behavior: 0\
+examples:\
+`-ph 1000000`\
+`-ph 1,000,000`
 
 # -pricelower, -pl
-notifies when price matches this number or lower; allows commas
-default: inf
-examples:
--pl 2000000
--pl 2,000,000
+notifies when price matches this number or lower; allows commas\
+default behavior: inf\
+examples:\
+`-pl 2000000`\
+`-pl 2,000,000`
 
 # -category, -ca
-exact string match; case-insensitive; whitespace-insensitive; NO DASHES
-one of the follow:
-Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory
-Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail
-Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear
-Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material
-Card, Blueprint, Mount, Costume, Premium
+exact string match\
+one of the follow:\
+**Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**\
+**Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**\
+**Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**\
+**Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**\
+**Card, Blueprint, Mount, Costume, Premium**\
+default behavior: any category\
+example:\
+`-ca headweartail`
 
 # -assign, -as, -for
-tag someone in discord
-cannot assign to someone who's permission level is equal to or higher than yours
-default: you
-example:
--assign @Lovyrn
+tag a person or a role in discord and assign this request to them\
+cannot assign to someone who's internal permission level is equal to or higher than yours\
+default behavior: request assigned to you\
+examples:\
+`-assign @Lovyrn`\
+`-for @Arch-snapping-squad`
 
 
