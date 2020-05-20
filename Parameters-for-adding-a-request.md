@@ -109,6 +109,6 @@ cannot assign to someone who's internal permission level is equal to or higher t
 default behavior: request assigned to you\
 examples:\
 `-assign @Lovyrn`\
-`-for @Arch-snapping-squad`
+`-assign @Arch-snapping-squad`
 
 
