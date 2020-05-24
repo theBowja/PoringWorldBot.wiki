@@ -24,29 +24,29 @@ The values for each parameter is **case-insensitive** and **whitespace-insensiti
 - [-assign, -as, -for](#-assign--as--for)
 
 # -name, -na
-exact string match (copy from poring.world)\
-default behavior: any name\
+**Exact** string match. If the name does not exactly match the name from poring.world, then it will not find what you are looking for\
+default behavior: any item\
 examples:\
 `-na s t A u N c H R i N g`\
 `-na Anubis ★ card`\
 `-na Lernaean Hydra`
 
 # -enchant, -en
-exact string match\
+**Exact** string match\
 one of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
 default behavior: any enchant or not\
 example:\
 `-en morale`
 
 # -enchantlevel, -el
-comma-separated list of numbers between **0** and **4**\
+Comma-separated list of numbers between **0** and **4**\
 default behavior: any enchant level\
 example:\
 `-el 4`\
 `-el 3,4`
 
 # -refine, -re
-comma-separated list of numbers between **0** and **15**\
+Comma-separated list of numbers between **0** and **15**\
 default behavior: any refine level\
 examples:\
 `-re 15`\
@@ -54,57 +54,58 @@ examples:\
 `-re 10,11,12,13,14,15`
 
 # -slotted, -sl
-one of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
+One of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
 default behavior: any\
 example:\
 `-sl no`
 
 # -broken, -br
-one of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
+One of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
 default behavior: any\
 example:\
 `-br true`
 
 # -category, -ca
-exact string match\
-one of the follow:\
-**Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**\
-**Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**\
-**Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**\
-**Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**\
-**Card, Blueprint, Mount, Costume, Premium**\
+**Exact** string match\
+One of the following:\
+- **Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**\
+- **Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**\
+- **Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**\
+- **Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**\
+- **Card, Blueprint, Mount, Costume, Premium**\
 default behavior: any category\
 example:\
 `-ca headweartail`
 
 # -pricehigher, -ph
-notifies when price matches this number or higher; allows commas\
+Notifies when price matches this number or higher; allows commas\
 default behavior: 0\
 examples:\
 `-ph 1000000`\
 `-ph 1,000,000`
 
 # -pricelower, -pl
-notifies when price matches this number or lower; allows commas\
+Notifies when price matches this number or lower; allows commas\
 default behavior: inf\
 examples:\
 `-pl 2000000`\
 `-pl 2,000,000`
 
 # -stock, -st
-notifies when number of stock matches this number or higher\
+Notifies when number of stock matches this number or higher\
 default behavior: 1\
 example:\
 `-st 2`
 
 # -buyer, -buyers, -bu
-notifies when number of buyers matches this number or higher; allows commas\
+Notifies when number of buyers matches this number or higher; allows commas\
+Warning: the bot only checks buyers once when the snap first appears on poring.world. It will not check again later
 default behavior: 0\
 example:
 `-bu 100`
 
 # -assign, -as, -for
-tag a person or a role in discord and assign this request to them\
+Tag a person or a role in discord and assign this request to them\
 cannot assign to someone who's internal permission level is equal to or higher than yours\
 default behavior: request assigned to you\
 examples:\
