@@ -106,8 +106,8 @@ example:
 `-bu 100`
 
 # -assign, -as, -for
-Tag a person or a role in discord and assign this request to them\
-cannot assign to someone who's internal permission level is equal to or higher than yours\
+Tag a **person** or a **role** in discord and assign this request to them\
+Cannot assign to someone who's internal permission level is equal to or higher than yours\
 default behavior: request assigned to you\
 examples:\
 `-assign @Lovyrn`\
