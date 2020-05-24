@@ -24,7 +24,7 @@ The values for each parameter is **case-insensitive** and **whitespace-insensiti
 - [-assign, -as, -for](#-assign--as--for)
 
 # -name, -na
-**Exact** string match. If the name does not exactly match the name from poring.world, then it will not find what you are looking for\
+**Exact** string match. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.\
 default behavior: any item\
 examples:\
 `-na s t A u N c H R i N g`\
@@ -67,12 +67,13 @@ example:\
 
 # -category, -ca
 **Exact** string match\
-One of the following:\
-- **Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**\
-- **Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**\
-- **Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**\
-- **Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**\
-- **Card, Blueprint, Mount, Costume, Premium**\
+One of the following:
+* **Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**
+* **Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**
+* **Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**
+* **Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**
+* **Card, Blueprint, Mount, Costume, Premium**
+
 default behavior: any category\
 example:\
 `-ca headweartail`
