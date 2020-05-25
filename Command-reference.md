@@ -1,27 +1,40 @@
 The page describes how you can summon the bot and what commands are available for you to use.
+Each command may or may not have additional required parameters. If it not specified, then the command doesn't have parameters.
 
+# watch, listenhereyoulittleshi
+It will starting listening to this channel for any of the commands below. 
 
-# -watch, -listenhereyoulittleshi
+# alive, awake, up
+Test if bot is still running. If it is running, then the bot will react to your message with a smiley face.
 
-# -alive, -awake, -up
+# help
+Gives link to this page. Very helpful I know.
 
-# -help
+# pingmewhen, tagmewhen, tellmewhen
+ping me when a snap owo
+Limited 6 to 
+Parameters: https://github.com/theBowja/PoringWorldBot/wiki/Parameters-for-adding-a-request
 
-# -pingmewhen, -tagmewhen, -tellmewhen
+# show, showme
+Shows all the requests a user has inputted into a channel
 
-# -show, -showme
+# delete, remove
 
-# -delete, -remove
+# thanks, thank you
+no problem
 
-# -thanks, -thank you
+# pls
+unimplemented meme
 
-# unimplemented tbd -pricecheck, -pc
+# pricecheck, pc
+unimplemented
 
-# unimplemented tbd -showhere
+# showhere
+unimplemented
 
-# -unwatch
+# unwatch
 
-# -force, -search, -query
+# force, search, query
 
-# -permit, -nwordpass
+# permit, nwordpass
 
