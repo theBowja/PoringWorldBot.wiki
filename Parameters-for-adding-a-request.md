@@ -1,12 +1,12 @@
 This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in.\
 \
 The following are some examples you can learn from:\
-`@PoringWorldBot pingmewhen -name eye of dullahan -refine 12`\
-`@PoringWorldBot pingmewhen -name static shield -en tenacity -el 3,4`\
-`@PoringWorldBot tellmewhen -category headwearface -enchant morale -el 2,3,4`\
-`@PoringWorldBot tellmewhen -ca tail -enchant arch -assign @archsnapping`\
-`@PoringWorldBot tagmewhen -name monocle -refine 3,4 -broken yes -enchant none`\
-`@PoringWorldBot tagmewhen -name rune boots -refine 1,2,3,4 -br true -en none -slotted no`\
+`@PoringWorldBot request -name eye of dullahan -refine 12`\
+`@PoringWorldBot request -name static shield -en tenacity -el 3,4`\
+`@PoringWorldBot pingwhen -category headwearface -enchant morale -el 2,3,4`\
+`@PoringWorldBot pingme -ca tail -enchant arch -assign @archsnapping`\
+`@PoringWorldBot tagwhen -name monocle -refine 3,4 -broken yes -enchant none`\
+`@PoringWorldBot tagme -name rune boots -refine 1,2,3,4 -br true -en none -slotted no`\
 \
 The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
 
@@ -16,6 +16,7 @@ The values for each parameter is **case-insensitive** and **whitespace-insensiti
 - [-refine, -re](#-refine--re)
 - [-slotted, -sl](#-slotted--sl)
 - [-broken, -br](#-broken--br)
+- [-alias, -al](#-alias--al)
 - [-category, -ca](#-category--ca)
 - [-pricehigher, -ph](#-pricehigher--ph)
 - [-pricelower, -pl](#-pricelower--pl)
@@ -60,10 +61,18 @@ example:\
 `-sl no`
 
 # -broken, -br
-One of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
+**One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
 default behavior: any\
 example:\
 `-br true`
+
+# -alias, -al
+**One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
+If yes, then requesting for 'Strength Ring' would also match you against 'Powerful Ring'
+You can check the list of aliases here: TODO
+default behavior: no alias\
+example:\
+`-al yes`
 
 # -category, -ca
 **Exact** string match\
