@@ -68,8 +68,8 @@ example:\
 
 # -alias, -al
 **One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
-If yes, then requesting for 'Strength Ring' would also match you against 'Powerful Ring'
-You can check the list of aliases here: TODO
+If yes, then requesting for 'Strength Ring' would also match you against 'Powerful Ring'\
+You can check the list of aliases here: TODO. Message me if a certain alias is not there.\
 default behavior: no alias\
 example:\
 `-al yes`
