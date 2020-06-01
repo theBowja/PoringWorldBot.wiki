@@ -1,12 +1,12 @@
 This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in.\
 \
 The following are some examples you can learn from:\
-`@PoringWorldBot request -name eye of dullahan -refine 12`\
-`@PoringWorldBot request -name static shield -en tenacity -el 3,4`\
-`@PoringWorldBot pingwhen -category headwearface -enchant morale -el 2,3,4`\
-`@PoringWorldBot pingme -ca tail -enchant arch -assign @archsnapping`\
-`@PoringWorldBot tagwhen -name monocle -refine 3,4 -broken yes -enchant none`\
-`@PoringWorldBot tagme -name rune boots -refine 1,2,3,4 -br true -en none -slotted no`\
+```@PoringWorldBot request -name eye of dullahan -refine 12```\
+```@PoringWorldBot request -name static shield -en tenacity -el 3,4```\
+```@PoringWorldBot pingwhen -na malang snow crab -en arch -el 4 -alias yes -assign @archsnapping```\
+```!pwb pingme -na andre* card```\
+```!pwb tagwhen -name monocle -refine 3,4 -broken yes -enchant none```\
+```!pwb tagme -name rune boots -refine 1,2,3,4 -br true -en none -slotted no```\
 \
 The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
 
@@ -25,100 +25,101 @@ The values for each parameter is **case-insensitive** and **whitespace-insensiti
 - [-assign, -as, -for](#-assign--as--for)
 
 # -name, -na
-**Exact** string match. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.\
-default behavior: any item\
-examples:\
-`-na s t A u N c H R i N g`\
+**Exact** string match. Asterisk substitutes for ★. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.\
+Default exclude behavior: any item name is matched\
+Examples:\
+`-na s t A u N c H R i N g :)`\
 `-na Anubis ★ card`\
 `-na Lernaean Hydra`
 
 # -enchant, -en
 **Exact** string match\
-one of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
-default behavior: any enchant or not\
-example:\
+**One** of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
+Default exclude behavior: any enchant or not\
+Example:\
 `-en morale`
 
 # -enchantlevel, -el
 Comma-separated list of numbers between **0** and **4**\
-default behavior: any enchant level\
-example:\
+Default exclude behavior: any enchant level\
+Examples:\
 `-el 4`\
 `-el 3,4`
 
 # -refine, -re
 Comma-separated list of numbers between **0** and **15**\
-default behavior: any refine level\
-examples:\
+Default exclude behavior: any refine level\
+Examples:\
 `-re 15`\
 `-re 3,4`\
 `-re 10,11,12,13,14,15`
 
 # -slotted, -sl
-One of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
-default behavior: any\
-example:\
+**One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
+Default exclude behavior: any slotted or not\
+Example:\
 `-sl no`
 
 # -broken, -br
 **One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
-default behavior: any\
-example:\
+Default exclude behavior: any broken or not\
+Example:\
 `-br true`
 
 # -alias, -al
 **One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
 If yes, then requesting for 'Strength Ring' would also match you against 'Powerful Ring'\
-You can check the list of aliases here: TODO. Message me if a certain alias is not there.\
-default behavior: no alias\
-example:\
+You can check the [list of aliases here](https://github.com/theBowja/PoringWorldBot/blob/master/aliases.js). Make a github issue or message me in discord secretlyrice#5536 if a certain alias is not there.\
+Default exclude behavior: doesn't match you against aliased equipments\
+Example:\
 `-al yes`
 
 # -category, -ca
 **Exact** string match\
-One of the following:
+**One** of the following:
 * **Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**
 * **Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**
 * **Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**
 * **Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**
 * **Card, Blueprint, Mount, Costume, Premium**
 
-default behavior: any category\
-example:\
+Default exclude behavior: any category is matched\
+Examples:\
+`-ca accessory`\
 `-ca headweartail`
 
 # -pricehigher, -ph
 Notifies when price matches this number or higher; allows commas\
-default behavior: 0\
-examples:\
+Default excluded behavior: 0\
+Examples:\
 `-ph 1000000`\
 `-ph 1,000,000`
 
 # -pricelower, -pl
 Notifies when price matches this number or lower; allows commas\
-default behavior: inf\
-examples:\
+Default behavior: inf\
+Examples:\
 `-pl 2000000`\
 `-pl 2,000,000`
 
 # -stock, -st
 Notifies when number of stock matches this number or higher\
-default behavior: 1\
-example:\
+Default behavior: 1\
+Example:\
 `-st 2`
 
 # -buyer, -buyers, -bu
 Notifies when number of buyers matches this number or higher; allows commas\
 Warning: the bot only checks buyers once when the snap first appears on poring.world. It will not check again later
 default behavior: 0\
-example:\
+Example:\
 `-bu 100`
 
 # -assign, -as, -for
 Tag a **person** or a **role** in discord and assign this request to them\
 Cannot assign to someone who's internal permission level is equal to or higher than yours\
-default behavior: request assigned to you\
-examples:\
+Default excluded behavior: request is assigned to you\
+Examples:\
 `-assign @Lovyrn`\
 `-assign @Arch-snapping-squad`
 
