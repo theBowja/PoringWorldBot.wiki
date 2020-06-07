@@ -7,6 +7,7 @@ The following are some examples you can learn from:\
 ```!pwb pingme -na andre* card```\
 ```!pwb tagwhen -name monocle -refine 3,4 -broken yes -enchant none```\
 ```!pwb tagme -name rune boots -refine 1,2,3,4 -br true -en none -slotted no```\
+```!pwb pingme -na boss card -pricelower 100,000,000```\
 \
 The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
 
@@ -25,11 +26,20 @@ The values for each parameter is **case-insensitive** and **whitespace-insensiti
 - [-assign, -as, -for](#-assign--as--for)
 
 # -name, -na
-**Exact** string match. Asterisk substitutes for ★. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.\
+**Exact** string match. Asterisk * substitutes for ★. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.\
+Additional matches:
+* **MVP Card** matches for all regular MVP cards only.
+* **Mini Card** matches for all regular Mini cards only.
+* **MVP★ Card** matches for all starred MVP cards only.
+* **Mini★ Card** matches for all starred Mini cards only.
+* **MVP/Mini Card** matches for all regular MVP and Mini cards only.
+* **MVP/Mini★ Card** matches for all starred MVP and Mini cards only.
+* **Undead Card, Dead Card, Revenant Card** matches for all Revenant cards only.
+* **Boss Card** matches for all MVP, Mini, MVP★, Mini★, and Revenant Cards.\
 Default exclude behavior: any item name is matched\
 Examples:\
 `-na s t A u N c H R i N g :)`\
-`-na Anubis ★ card`\
+`-na Anubis * card`\
 `-na Lernaean Hydra`
 
 # -enchant, -en
