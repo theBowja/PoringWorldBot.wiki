@@ -26,7 +26,7 @@ The values for each parameter is **case-insensitive** and **whitespace-insensiti
 - [-assign, -as, -for](#-assign--as--for)
 
 # -name, -na
-**Exact** string match. Asterisk * substitutes for ★. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.\
+**Exact** string match. Asterisk **\*** substitutes for **★**. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.\
 Additional matches:
 * **MVP Card** matches for all regular MVP cards only.
 * **Mini Card** matches for all regular Mini cards only.
@@ -35,7 +35,8 @@ Additional matches:
 * **MVP/Mini Card** matches for all regular MVP and Mini cards only.
 * **MVP/Mini★ Card** matches for all starred MVP and Mini cards only.
 * **Undead Card, Dead Card, Revenant Card** matches for all Revenant cards only.
-* **Boss Card** matches for all MVP, Mini, MVP★, Mini★, and Revenant Cards.\
+* **Boss Card** matches for all MVP, Mini, MVP★, Mini★, and Revenant Cards.
+
 Default exclude behavior: any item name is matched\
 Examples:\
 `-na s t A u N c H R i N g :)`\
