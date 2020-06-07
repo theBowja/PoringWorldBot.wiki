@@ -41,7 +41,8 @@ Default exclude behavior: any item name is matched\
 Examples:\
 `-na s t A u N c H R i N g :)`\
 `-na Anubis * card`\
-`-na Lernaean Hydra`
+`-na Lernaean Hydra`\
+`-na Mini *card`
 
 # -enchant, -en
 **Exact** string match\
