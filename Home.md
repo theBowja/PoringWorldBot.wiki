@@ -12,7 +12,7 @@ You can use [this invite link](https://discordapp.com/oauth2/authorize?client_id
 - **Add Reactions**: I dunno if this is required lol.
 
 ## Quick setup
-<img align="right" width="47%" height="47%" src="https://github.com/theBowja/PoringWorldBot/blob/master/images/showcase.png">
+<img align="right" width="40%" height="40%" src="https://github.com/theBowja/PoringWorldBot/blob/master/images/showcase.png">
 
 1. Use the link provided above to add the bot to your server. Be sure to include all the required permissions.
 2. Create a new channel. A few requests can create a lot of spam throughout the day that you probably don't want in your main channels.
