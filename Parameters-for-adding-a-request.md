@@ -92,8 +92,8 @@ Example:\
 # -category, -ca
 **Exact** string match\
 **One** of the following:
-* **Equipment Weapon, Equipment OffHand, Equipment Armor, Equipment Garment, Equipment Footgear, Equipment Accessory,**
-* **Headwear Head, Headwear Face, Headwear Mouth, Headwear Back, Headwear Tail,**
+* **Weapon, OffHand, Armor, Garment, Footgear, Accessory,**
+* **Head, Face, Mouth, Back, Tail,**
 * **Card Weapon, Card OffHand, Card Armor, Card Garment, Card Shoe, Card Accessory, Card Headwear,**
 * **Item Potion/Effect, Item Refine, Item Scroll/Album, Item Material, Item Holiday Material, Item Pet Material,**
 * **Card, Blueprint, Mount, Costume, Premium**
