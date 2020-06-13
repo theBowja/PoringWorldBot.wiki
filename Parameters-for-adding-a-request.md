@@ -47,6 +47,7 @@ Examples:\
 # -enchant, -en
 **Exact** string match\
 **One** of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
+Warning: sharp will not match against sharp blade\
 Default exclude behavior: any enchant or not\
 Example:\
 `-en morale`
