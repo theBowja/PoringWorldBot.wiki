@@ -68,11 +68,12 @@ Examples:\
 `-re 10,11,12,13,14,15`
 
 # -slotted, -sl
-**Exact** string match. No commas.\
-**One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
-Default exclude behavior: any slotted or not\
+*Exact* string match for *one* of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
+Default exclude behavior: any slotted or non-slotted\
 Example:\
-`-sl no`
+*excluded*: matches both slotted and non-slotted equipments\
+`-sl yes`: matches only slotted equipments\
+`-sl no`: matches only non-slotted equipments
 
 # -broken, -br
 **Exact** string match. No commas.\
