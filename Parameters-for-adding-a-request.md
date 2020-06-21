@@ -1,9 +1,9 @@
 This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in.\
 \
 The following are some examples you can learn from:\
-```@PoringWorldBot request -name eye of dullahan -refine 12```\
-```@PoringWorldBot request -name static shield -en tenacity -el 3,4```\
-```@PoringWorldBot pingwhen -na malang snow crab -en arch -el 4 -alias yes -assign @archsnapping```\
+```!pwb request -name eye of dullahan -refine 12```\
+```!pwb request -name static shield -en tenacity -el 3,4```\
+```!pwb pingwhen -na malang snow crab -en arch -el 4 -alias yes -assign @archsnapping```\
 ```!pwb pingme -na andre* card```\
 ```!pwb tagwhen -name monocle -refine 3,4 -broken yes -enchant none```\
 ```!pwb tagme -name rune boots -refine 1,2,3,4 -br true -en none -slotted no```\
