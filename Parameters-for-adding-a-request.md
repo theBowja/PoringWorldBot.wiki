@@ -126,7 +126,7 @@ Example:\
 
 # -buyer, -buyers, -bu
 Notifies when number of buyers matches this number or higher; allows commas\
-Warning: the bot only checks buyers once when the snap first appears on poring.world. It will not check again later
+Warning: the bot only checks buyers once when the snap first appears on poring.world. It will not check again later. I probably won't get around to fixing this anytime soon\
 default behavior: 0\
 Example:\
 `-bu 100`
