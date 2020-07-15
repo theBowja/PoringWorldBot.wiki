@@ -2,7 +2,8 @@ TODO
 
 # message.pwb
 I attach an object to message that contains many useful properties
-```message.pwb = {
+```
+message.pwb = {
   content: {
     summon: string,
     command: string,
