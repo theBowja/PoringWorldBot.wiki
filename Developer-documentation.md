@@ -1,26 +1,28 @@
 TODO
 
-# message.pwb
-I attach an object to message that contains many useful properties
+# pwbContent, pwbUser, pwbChannel, pwbTarget
+objects destructured in all the functions in commands.js
 ```
-message.pwb = {
-  content: {
-    summon: string,
-    command: string,
-    body: string
-  },
-  user: {
-    dkidID: integer,
-    permission: integer,
-    discordid: string,
-    guildid: string
-  },
-  channel: {
-    chID: integer,
-    discordchid: string,
-    guildid: string,
-    limitedto: integer
-  }
+pwbContent = {
+  summon: string,
+  command: string,
+  body: string
+}
+```
+```
+pwbUser = {
+  dkidID: integer,
+  permission: integer,
+  discordid: string,
+  guildid: string
+}
+```
+```
+pwbChannel = {
+  chID: integer,
+  discordchid: string,
+  guildid: string,
+  limitedto: integer
 }
 ```
 
