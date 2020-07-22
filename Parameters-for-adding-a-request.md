@@ -135,9 +135,11 @@ Example:\
 Tag a **person** or a **role** in discord and assign this request to them\
 Do not tag your user-self\
 Cannot assign to someone who's internal permission level is equal to or higher than yours\
+I do not recommend using special mentions but in case you really need to... use 'everyone' and 'here' without the '@'\
 Default excluded behavior: request will be assigned to you\
 Examples:\
 `-assign @Lovyrn`\
-`-assign @Arch-snapping-squad`
+`-assign @Arch-snapping-squad`\
+`-assign everyone`
 
 
