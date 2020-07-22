@@ -133,8 +133,9 @@ Example:\
 
 # -assign, -as, -for
 Tag a **person** or a **role** in discord and assign this request to them\
+Do not tag your user-self\
 Cannot assign to someone who's internal permission level is equal to or higher than yours\
-Default excluded behavior: request is assigned to you\
+Default excluded behavior: request will be assigned to you\
 Examples:\
 `-assign @Lovyrn`\
 `-assign @Arch-snapping-squad`
