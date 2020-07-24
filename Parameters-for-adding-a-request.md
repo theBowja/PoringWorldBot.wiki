@@ -105,18 +105,28 @@ Examples:\
 `-ca headweartail`
 
 # -pricehigher, -ph
-Notifies when price matches this number or higher; allows commas\
-Default excluded behavior: 0\
+Enter an integer or a decimal number followed by an optional modifier\
+* **t** - multiplies the number by 1000
+* **m** - multiplies the number by 1000000
+* **b** - multiplies the number by 1000000000
+Notifies when price matches this number or higher; commas will be automatically stripped\
+Default excluded behavior: matches a snap at any price\
 Examples:\
-`-ph 1000000`\
-`-ph 1,000,000`
+`-ph 1200000`\
+`-ph 1,200,000`\
+`-ph 1.2m`
 
 # -pricelower, -pl
-Notifies when price matches this number or lower; allows commas\
-Default behavior: inf\
+Enter an integer or a decimal number followed by an optional modifier\
+* **t** - multiplies the number by 1000
+* **m** - multiplies the number by 1000000
+* **b** - multiplies the number by 1000000000
+Notifies when price matches this number or lower; commas will be automatically stripped\
+Default behavior: matches a snap at any price\
 Examples:\
-`-pl 2000000`\
-`-pl 2,000,000`
+`-pl 2440000`\
+`-pl 2,440,000`\
+`-pl 2.44m`
 
 # -stock, -st
 Notifies when number of stock matches this number or higher\
