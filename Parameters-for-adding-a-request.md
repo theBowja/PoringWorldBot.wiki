@@ -37,7 +37,7 @@ Additional matches: you must include **-alias on** in order for the following to
 * **Undead Card, Dead Card, Revenant Card** matches for all Revenant cards only.
 * **Boss Card** matches for all MVP, Mini, MVP★, Mini★, and Revenant Cards.
 
-Default exclude behavior: any item name is matched\
+Default exclude behavior: matches any snap\
 Examples:\
 `-na s t A u N c H R i N g :)`\
 `-na Anubis * card`\
@@ -47,21 +47,21 @@ Examples:\
 # -enchant, -en
 **Autocomplete** string for **one** of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
 Warning: sharp will not match against sharp blade\
-Default exclude behavior: any enchant or not\
+Default exclude behavior: matches both enchant and non-enchanted snaps\
 Example:\
 `-en morale`\
 `-en sb` -> `-en sharp blade`
 
 # -enchantlevel, -el
 Comma-separated list of numbers between **0** and **4**\
-Default exclude behavior: any enchant level\
+Default exclude behavior: matches snaps at any enchant level\
 Examples:\
 `-el 4`\
 `-el 3,4`
 
 # -refine, -re
 Comma-separated list of numbers between **0** and **15**\
-Default exclude behavior: any refine level\
+Default exclude behavior: matches snaps at any refine level\
 Examples:\
 `-re 15`\
 `-re 3,4`\
@@ -69,7 +69,7 @@ Examples:\
 
 # -slotted, -sl
 *Exact* string match for *one* of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
-Default exclude behavior: any slotted or non-slotted\
+Default exclude behavior: matches both slotted and non-slotted snaps\
 Example:\
 *excluded*: matches both slotted and non-slotted equipments\
 `-sl yes`: matches only slotted equipments\
@@ -78,7 +78,7 @@ Example:\
 # -broken, -br
 **Exact** string match. No commas.\
 **One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
-Default exclude behavior: any broken or not\
+Default exclude behavior: matches both broken and non-broken snaps\
 Example:\
 `-br true`
 
@@ -109,6 +109,7 @@ Enter an integer or a decimal number followed by an optional modifier\
 * **t** - multiplies the number by 1000
 * **m** - multiplies the number by 1000000
 * **b** - multiplies the number by 1000000000
+
 Notifies when price matches this number or higher; commas will be automatically stripped\
 Default excluded behavior: matches a snap at any price\
 Examples:\
@@ -121,6 +122,7 @@ Enter an integer or a decimal number followed by an optional modifier\
 * **t** - multiplies the number by 1000
 * **m** - multiplies the number by 1000000
 * **b** - multiplies the number by 1000000000
+
 Notifies when price matches this number or lower; commas will be automatically stripped\
 Default behavior: matches a snap at any price\
 Examples:\
@@ -143,7 +145,7 @@ Example:\
 
 # -assign, -as, -for
 Tag a **user** or a **role** in discord and assign this request to them\
-Do not tag your user-self\
+Do not tag your userself\
 Cannot assign to someone who's internal permission level is equal to or higher than yours\
 I recommend tagging roles over special mentions but in case you really need to... put 'everyone' and 'here' without the '@'\
 Default excluded behavior: request will be assigned to you\
