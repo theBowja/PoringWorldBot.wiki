@@ -1,4 +1,4 @@
-This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in.\
+This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in. `req`, `request`, `pingme`, `pingwhen`, `tagme`, `tagwhen` are all the same commands that can be used for making a snap request.\
 \
 The following are some examples you can learn from:\
 ```!pwb request -name eye of dullahan -refine 12```\
