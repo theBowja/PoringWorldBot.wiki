@@ -83,12 +83,12 @@ Example:\
 `-br true`
 
 # -alias, -al
-**One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0, on, off**\
-If yes, then requesting for 'Strength Ring' would also match you against 'Powerful Ring'\
+Does not need a value provided.
+If you include this parameter, then requesting for 'Strength Ring' would also match you against 'Powerful Ring'\
 You can check the [list of aliases here](https://github.com/theBowja/PoringWorldBot/blob/master/aliases.js). Make a github issue or message me in discord secretlyrice#5536 if a certain alias is not there.\
 Default exclude behavior: doesn't match you against aliased equipments\
 Example:\
-`-al yes`
+`-alias`
 
 # -category, -ca
 **Exact** string match\
