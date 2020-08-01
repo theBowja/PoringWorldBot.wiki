@@ -7,7 +7,8 @@ The following are some examples you can learn from:\
 ```!pwb pingme -na andre* card```\
 ```!pwb tagwhen -name monocle -refine 3,4 -broken yes -enchant none```\
 ```!pwb tagme -name rune boots -refine 1,2,3,4 -br true -en none -slotted no```\
-```!pwb pingme -na boss card -alias on -pricelower 100,000,000```\
+```!pwb -na boss card -alias on -pricelower 100,000,000```\
+```!pwb -na delicious bamboo shoots```\
 \
 The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
 
