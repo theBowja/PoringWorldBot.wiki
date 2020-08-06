@@ -5,20 +5,20 @@ The following are some examples you can learn from:\
 ```!pwb request -name static shield -en tenacity -el 3,4```\
 ```!pwb pingwhen -na malang snow crab -en arch -el 4 -alias yes -assign @archsnapping```\
 ```!pwb pingme -na andre* card```\
-```!pwb tagwhen -name monocle -refine 3,4 -broken yes -enchant none```\
-```!pwb tagme -name rune boots -refine 1,2,3,4 -br true -en none -slotted no```\
-```!pwb -na boss card -alias on -pricelower 100,000,000```\
+```!pwb tagwhen -name monocle -refine 3,4 -broken -enchant none```\
+```!pwb tagme -name rune boots -refine 1,2,3,4 -br -en none -slotted no```\
+```!pwb -na boss card -alias -pricelower 100,000,000```\
 ```!pwb -na delicious bamboo shoots```\
 \
-The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
+Each parameter name will be **autocompleted** meaning you can get away with typing 'br' instead of 'broken' and 'us' instead of 'unslotted'. The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
 
 - [-name, -na](#-name--na)
 - [-enchant, -en](#-enchant--en)
 - [-enchantlevel, -el](#-enchantlevel--el)
 - [-refine, -re](#-refine--re)
-- [-slotted, -sl, -unslotted, -us](#-slotted--sl--unslotted--us)
-- [-broken, -br, -unbroken, -ub](#-broken--br--unbroken--ub)
-- [-alias, -al](#-alias--al)
+- [-slotted, -unslotted](#-slotted--unslotted)
+- [-broken, -unbroken](#-broken--unbroken)
+- [-alias](#-alias)
 - [-category, -ca](#-category--ca)
 - [-pricehigher, -ph](#-pricehigher--ph)
 - [-pricelower, -pl](#-pricelower--pl)
@@ -68,7 +68,7 @@ Examples:\
 `-re 3,4`\
 `-re 10,11,12,13,14,15`
 
-# -slotted, -sl, -unslotted, -us
+# -slotted, -unslotted
 Does not need a value provided.\
 **Optional** value must match *one* of the following: **yes, no, y, n, true, false, t, f, 1, 0**\
 Default exclude behavior: matches both slotted and non-slotted snaps\
@@ -77,7 +77,7 @@ Example:\
 `-sl` -> `-slotted`: matches only slotted equipments\
 `-slot no` -> `-unslotted`: matches only non-slotted equipments
 
-# -broken, -br, -unbroken, -ub
+# -broken, -unbroken
 Does not need a value provided.\
 **Optional** value must match *one* of the following: **yes, no, y, n, true, false, t, f, 1, 0**\
 Default exclude behavior: matches both broken and non-broken snaps\
@@ -86,7 +86,7 @@ Example:\
 `-unbrok false` -> `-broken`\
 `-ub` -> `-unbroken`
 
-# -alias, -al
+# -alias
 Does not need a value provided.\
 Including this parameter will allow you to get pinged for snaps across equipment upgrades.\
 For example if you do `-name Strength Ring -alias`, then you'll also get pinged for Powerful Ring and Ring of Contract.\
