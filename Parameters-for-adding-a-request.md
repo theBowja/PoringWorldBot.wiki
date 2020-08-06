@@ -16,8 +16,8 @@ The values for each parameter is **case-insensitive** and **whitespace-insensiti
 - [-enchant, -en](#-enchant--en)
 - [-enchantlevel, -el](#-enchantlevel--el)
 - [-refine, -re](#-refine--re)
-- [-slotted, -sl](#-slotted--sl)
-- [-broken, -br](#-broken--br)
+- [-slotted, -sl, -unslotted, -us](#-slotted--sl--unslotted--us)
+- [-broken, -br, -unbroken, -ub](#-broken--br--unbroken--ub)
 - [-alias, -al](#-alias--al)
 - [-category, -ca](#-category--ca)
 - [-pricehigher, -ph](#-pricehigher--ph)
@@ -68,24 +68,30 @@ Examples:\
 `-re 3,4`\
 `-re 10,11,12,13,14,15`
 
-# -slotted, -sl
-*Exact* string match for *one* of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
+# -slotted, -sl, -unslotted, -us
+Does not need a value provided.\
+**Optional** value must match *one* of the following: **yes, no, y, n, true, false, t, f, 1, 0**\
 Default exclude behavior: matches both slotted and non-slotted snaps\
 Example:\
 *excluded*: matches both slotted and non-slotted equipments\
-`-sl yes`: matches only slotted equipments\
-`-sl no`: matches only non-slotted equipments
+`-sl` -> `-slotted`: matches only slotted equipments\
+`-slot no` -> `-unslotted`: matches only non-slotted equipments
 
-# -broken, -br
-**Exact** string match. No commas.\
-**One** of the following values: **yes, no, y, n, true, false, t, f, 1, 0**\
+# -broken, -br, -unbroken, -ub
+Does not need a value provided.\
+**Optional** value must match *one* of the following: **yes, no, y, n, true, false, t, f, 1, 0**\
 Default exclude behavior: matches both broken and non-broken snaps\
 Example:\
-`-br true`
+`-br yes` -> `-broken`\
+`-unbrok false` -> `-broken`\
+`-ub` -> `-unbroken`
 
 # -alias, -al
-Does not need a value provided.
-If you include this parameter, then requesting for 'Strength Ring' would also match you against 'Powerful Ring'\
+Does not need a value provided.\
+Including this parameter will allow you to get pinged for snaps across equipment upgrades.\
+For example if you do `-name Strength Ring -alias`, then you'll also get pinged for Powerful Ring and Ring of Contract.\
+TODO: refine drop will also be accounted for you.\
+TODO: For example doing `-name Rune Boots -refine 12 -alias` will get you pings for +14 Rune Shoes.\
 You can check the [list of aliases here](https://github.com/theBowja/PoringWorldBot/blob/master/aliases.js). Make a github issue or message me in discord secretlyrice#5536 if a certain alias is not there.\
 Default exclude behavior: doesn't match you against aliased equipments\
 Example:\
