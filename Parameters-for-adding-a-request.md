@@ -3,14 +3,14 @@ This page describes the parameters you can add to refine your request. Once a po
 The following are some examples you can learn from:\
 ```!pwb request -name eye of dullahan -refine 12```\
 ```!pwb request -name static shield -en tenacity -el 3,4```\
-```!pwb pingwhen -na malang snow crab -en arch -el 4 -alias yes -assign @archsnapping```\
+```!pwb pingwhen -na malang snow crab -en arch -el 4 -alias -assign @archsnapping```\
 ```!pwb pingme -na andre* card```\
 ```!pwb tagwhen -name monocle -refine 3,4 -broken -enchant none```\
 ```!pwb tagme -name rune boots -refine 1,2,3,4 -br -en none -slotted no```\
 ```!pwb -na boss card -alias -pricelower 100,000,000```\
 ```!pwb -na delicious bamboo shoots```\
 \
-Each parameter name will be **autocompleted** meaning you can get away with typing 'br' instead of 'broken' and 'us' instead of 'unslotted'. The values for each parameter is **case-insensitive** and **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
+Everything is **case-insensitive**. Each parameter name will be **autocompleted** meaning you can get away with typing 'br' instead of 'broken' and 'us' instead of 'unslotted'. The values for each parameter is **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
 
 - [-name, -na](#-name--na)
 - [-enchant, -en](#-enchant--en)
