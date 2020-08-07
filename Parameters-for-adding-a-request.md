@@ -54,19 +54,21 @@ Example:\
 `-en sb` -> `-en sharp blade`
 
 # -enchantlevel, -el
-Comma-separated list of numbers between **0** and **4**\
+Comma-separated list of numbers or ranges between **0** and **4**\
 Default exclude behavior: matches snaps at any enchant level\
 Examples:\
 `-el 4`\
-`-el 3,4`
+`-el 3,4`\
+`-el 2-6` -> `-el 2-4`
 
 # -refine, -re
-Comma-separated list of numbers between **0** and **15**\
+Comma-separated list of numbers or ranges between **0** and **15**\
 Default exclude behavior: matches snaps at any refine level\
 Examples:\
 `-re 15`\
 `-re 3,4`\
-`-re 10,11,12,13,14,15`
+`-re 10,11,12,13,14,15` -> `-re 10-15`\
+`-re 4,5-8,7-11` -> `-re 4-11`
 
 # -slotted, -unslotted
 Does not need a value provided.\
