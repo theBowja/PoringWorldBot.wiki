@@ -6,7 +6,7 @@ The following are some examples you can learn from:\
 ```!pwb pingwhen -na malang snow crab -en arch -el 4 -alias -assign @archsnapping```\
 ```!pwb pingme -na andre* card```\
 ```!pwb tagwhen -name monocle -refine 3,4 -broken -enchant none```\
-```!pwb tagme -name rune boots -refine 1,2,3,4 -br -en none -slotted no```\
+```!pwb tagme -name rune boots -refine 1-4 -br -en none -slotted no```\
 ```!pwb -na boss card -alias -pricelower 100,000,000```\
 ```!pwb -na delicious bamboo shoots```\
 \
@@ -46,7 +46,7 @@ Examples:\
 `-na Mini *card -alias on`
 
 # -enchant, -en
-**Autocomplete** string for **one** of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
+**Autocompleted** string for **one** of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
 Warning: sharp will not match against sharp blade\
 Default exclude behavior: matches both enchant and non-enchanted snaps\
 Example:\
