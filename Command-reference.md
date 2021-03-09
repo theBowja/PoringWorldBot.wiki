@@ -17,6 +17,7 @@ I will use the word "admin" throughout this page. This bot has an internal permi
 - [unwatch](#unwatch)
 - [force, search, query](#force-search-query)
 - [permit](#permit)
+- [cleanupmembers](#cleanupmembers)
 
 # watch, listen
 Admin format: `!pwb watch [<limitedto>]`\
@@ -82,3 +83,10 @@ Required parameter: permission level
 Changes the permission level of the tagged user. Cannot assign a permission level higher than your own.  
 Example: "!pwb permit @Lovyrn 1"  
 Response: react with
+
+# cleanupmembers
+Admin format: `!pwb cleanupmembers`
+Permission level: admin
+Removes the requests of any members that have left the guild.
+Do not spam this. It might take a while to finish.
+Example: "!pwb cleanupmembers"
