@@ -27,8 +27,7 @@ Everything is **case-insensitive**. Each parameter name will be **autocompleted*
 - [-assign, -as, -for](#-assign--as--for)
 
 # -name, -na
-**Exact** string match. Asterisk **\*** substitutes for **★**. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.\
-Additional matches: you must include **-alias on** in order for the following to work.
+**Exact** string match. Asterisk **\*** substitutes for **★**. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.
 * **MVP Card** matches for all regular MVP cards only.
 * **Mini Card** matches for all regular Mini cards only.
 * **MVP★ Card** matches for all starred MVP cards only.
@@ -37,6 +36,7 @@ Additional matches: you must include **-alias on** in order for the following to
 * **MVP/Mini★ Card** matches for all starred MVP and Mini cards only.
 * **Undead Card, Dead Card, Revenant Card** matches for all Revenant cards only.
 * **Boss Card** matches for all MVP, Mini, MVP★, Mini★, and Revenant Cards.
+* **Ancient Tier 1**, **Ancient Tier 2**, **Ancient Tier 3**, **Ancient Tier 4**, **Ancient Tier 5**, **Ancient Voucher** - please [see this wiki page.](https://github.com/theBowja/PoringWorldBot/wiki/Ancient-Voucher).
 
 Default exclude behavior: matches any snap\
 Examples:\
