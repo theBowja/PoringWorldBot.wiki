@@ -3,7 +3,7 @@ The following strings are available for general alias: `"Ancient Tier 1", "Ancie
 Each ancient tier corresponds to the list of equipments below. Ancient voucher corresponds to all of them.
 
 Example: `!pwb request -name Ancient Voucher`  
--- if any of the equipments below show up on **poring.world**, then you will get pinged.
+-- means if any of the equipments below show up on **poring.world**, then you will get pinged.
 
 ```
 const ancientTier1 = ["Heilion Bracelet", "Vinkt Magic Bracelet", "Ninja Clothes·Cold Night Song",
