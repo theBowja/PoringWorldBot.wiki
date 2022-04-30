@@ -5,7 +5,7 @@
 Create a new file called `auth.json` and add your bot's token into it.
 ```
 {
-  token: "BOT_TOKEN_HERE"
+  "token": "BOT_TOKEN_HERE"
 }
 ```
 
