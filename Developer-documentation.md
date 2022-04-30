@@ -10,6 +10,8 @@ Create a new file called `auth.json` and add your bot's token into it.
 }
 ```
 
+Here's what worked for me: Linux. Node v12.22.5
+
 
 # pwbContent, pwbUser, pwbChannel, pwbTarget
 objects destructured in all the functions in commands.js
