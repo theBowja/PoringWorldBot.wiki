@@ -1,7 +1,8 @@
 # Setup in Pi
-`sudo apt install nodejs`
-`sudo apt install npm`
-`npm install`
+`sudo apt install nodejs`\
+`sudo apt install npm`\
+`sudo npm install -g npm`\
+`npm install`\
 Create a new file called `auth.json` and add your bot's token into it.
 ```
 {
