@@ -3,6 +3,7 @@
 `sudo apt install npm`\
 `sudo npm install -g npm`\
 `npm install`\
+`sudo npm install -g forever`\
 Create a new file called `auth.json` and add your bot's token into it.
 ```
 {
@@ -11,6 +12,8 @@ Create a new file called `auth.json` and add your bot's token into it.
 ```
 
 Here's what worked for me: Linux. Node v12.22.5
+
+To start: `forever start bot.js`
 
 
 # pwbContent, pwbUser, pwbChannel, pwbTarget
