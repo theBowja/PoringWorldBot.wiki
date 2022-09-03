@@ -1,18 +1,18 @@
-This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in. `req`, `request`, `pingme`, `pingwhen`, `tagme`, `tagwhen` are all the same commands that can be used for making a snap request.\
+This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in. `/snaprequest` is the command used for making a snap request.\
 \
 The following are some examples you can learn from:\
-```!pwb request -name eye of dullahan -refine 12```\
-```!pwb request -name static shield -en tenacity -el 3,4```\
-```!pwb pingwhen -na malang snow crab -en arch -el 4 -alias -assign @archsnapping```\
-```!pwb pingme -na andre* card```\
-```!pwb tagwhen -name monocle -refine 3,4 -broken -enchant none```\
-```!pwb tagme -name rune boots -refine 1-4 -br -en none -slotted no```\
-```!pwb -na boss card -alias -pricelower 100,000,000```\
-```!pwb -na delicious bamboo shoots```\
+```/snaprequest itemname:eye of dullahan refine:12```\
+```/snaprequest itemname:static shield enchant:tenacity enchantlevel:3,4```\
+```/snaprequestfor role assign:@archsnapping itemname:malang snow crab enchant:arch enchantlevel:4 alias:true```\
+```/snaprequest itemname:andre* card```\
+```/snaprequest itemname:monocle refine:3,4 broken:true enchant:none```\
+```/snaprequest itemname:rune boots refine:1-4 broken:true enchant:none slotted:false```\
+```/snaprequest itemname:boss card alias:true pricelower:100,000,000```\
+```/snaprequest itemname:delicious bamboo shoots```\
 \
-Everything is **case-insensitive**. Each parameter name will be **autocompleted** meaning you can get away with typing 'br' instead of 'broken' and 'us' instead of 'unslotted'. The values for each parameter is **whitespace-insensitive**. However, there must be **NO dashes** or else the bot will not be able to read your request properly (they're allowed in -assign tags though because discord converts them to an id string).
+Everything is **case-insensitive**. The values for each parameter is **whitespace-insensitive**.
 
-- [-name, -na](#-name--na)
+- [itemname](#itemname)
 - [-enchant, -en](#-enchant--en)
 - [-enchantlevel, -el](#-enchantlevel--el)
 - [-refine, -re](#-refine--re)
@@ -26,7 +26,7 @@ Everything is **case-insensitive**. Each parameter name will be **autocompleted*
 - [-buyer, -buyers, -bu](#-buyer--buyers--bu)
 - [-assign, -as, -for](#-assign--as--for)
 
-# -name, -na
+# itemname
 **Exact** string match. Asterisk **\*** substitutes for **★**. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.
 * **MVP Card** matches for all regular MVP cards only.
 * **Mini Card** matches for all regular Mini cards only.
