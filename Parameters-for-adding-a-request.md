@@ -1,4 +1,4 @@
-This page describes the parameters you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in. `/snaprequest` is the command used for making a snap request.\
+This page describes the options you can add to refine your request. Once a popular snap that fits your criteria appears, it'll ping you in the channel you requested it in. `/snaprequest` is the command used for making a snap request.\
 \
 The following are some examples you can learn from:\
 ```/snaprequest itemname:eye of dullahan refine:12```\
@@ -10,21 +10,21 @@ The following are some examples you can learn from:\
 ```/snaprequest itemname:boss card alias:true pricelower:100,000,000```\
 ```/snaprequest itemname:delicious bamboo shoots```\
 \
-Everything is **case-insensitive**. The values for each parameter is **whitespace-insensitive**.
+Everything is **case-insensitive**. The values for each option is **whitespace-insensitive**.
 
 - [itemname](#itemname)
-- [-enchant, -en](#-enchant--en)
-- [-enchantlevel, -el](#-enchantlevel--el)
-- [-refine, -re](#-refine--re)
-- [-slotted, -unslotted](#-slotted--unslotted)
-- [-broken, -unbroken](#-broken--unbroken)
-- [-alias](#-alias)
-- [-category, -ca](#-category--ca)
-- [-pricehigher, -ph](#-pricehigher--ph)
-- [-pricelower, -pl](#-pricelower--pl)
-- [-stock, -st](#-stock--st)
-- [-buyer, -buyers, -bu](#-buyer--buyers--bu)
-- [-assign, -as, -for](#-assign--as--for)
+- [enchant](#enchant)
+- [enchantlevel](#enchantlevel)
+- [refine](#refine)
+- [slotted](#slotted)
+- [broken](#broken)
+- [alias](#alias)
+- [category](#category)
+- [pricehigher](#pricehigher)
+- [pricelower](#pricelower)
+- [stock](#stock)
+- [buyer](#buyer)
+- [assign](#assign)
 
 # itemname
 **Exact** string match. Asterisk **\*** substitutes for **★**. Punctuation like apostrophes don't matter. If the name does not exactly match the name from poring.world, then it will not find what you are looking for.
@@ -40,55 +40,52 @@ Everything is **case-insensitive**. The values for each parameter is **whitespac
 
 Default exclude behavior: matches any snap\
 Examples:\
-`-na s t A u N c H R i N g :)`\
-`-na Anubis * card`\
-`-na Lernaean Hydra`\
-`-na Mini *card -alias on`
+`itemname:s t A u N c H R i N g :)`\
+`itemname:Anubis * card`\
+`itemname:Lernaean Hydra`\
+`itemname:Mini *card alias:true`
 
-# -enchant, -en
+# enchant
 **Autocompleted** string for **one** of following values: **none, sharp, sharp blade, arch, zeal, morale, blasphemy, tenacity, divine blessing, armor breaking, anti mage, arcane, armor, magic, insight**\
 Warning: sharp will not match against sharp blade\
 Default exclude behavior: matches both enchant and non-enchanted snaps\
 Example:\
-`-en morale`\
-`-en sb` -> `-en sharp blade`
+`enchant:morale`\
+`enchant:sb` -> `enchant:sharp blade`
 
-# -enchantlevel, -el
+# enchantlevel
 Comma-separated list of numbers or ranges between **0** and **4**\
 Default exclude behavior: matches snaps at any enchant level\
 Examples:\
-`-el 4`\
-`-el 3,4`\
-`-el 2-6` -> `-el 2-4`
+`enchantlevel:4`\
+`enchantlevel:3,4`\
+`enchantlevel:2-6` -> `enchantlevel:2-4`
 
-# -refine, -re
+# refine
 Comma-separated list of numbers or ranges between **0** and **15**\
 Default exclude behavior: matches snaps at any refine level\
 Examples:\
-`-re 15`\
-`-re 3,4`\
-`-re 10,11,12,13,14,15` -> `-re 10-15`\
-`-re 4,5-8,7-11` -> `-re 4-11`
+`refine:15`\
+`refine:3,4`\
+`refine:10,11,12,13,14,15` -> `refine:10-15`\
+`refine:4,5-8,7-11` -> `refine:4-11`
 
-# -slotted, -unslotted
-Does not need a value provided.\
-**Optional** value must match *one* of the following: **yes, no, y, n, true, false, t, f, 1, 0**\
+# slotted
+True or false.\
 Default exclude behavior: matches both slotted and non-slotted snaps\
 Example:\
 *excluded*: matches both slotted and non-slotted equipments\
-`-sl` -> `-slotted`: matches only slotted equipments\
-`-slot no` -> `-unslotted`: matches only non-slotted equipments
+`slotted:true` matches only slotted equipments\
+`slotted:false` matches only non-slotted equipments
 
-# -broken, -unbroken
-Does not need a value provided.\
-**Optional** value must match *one* of the following: **yes, no, y, n, true, false, t, f, 1, 0**\
+# broken
+True or false.\
 Default exclude behavior: matches both broken and non-broken snaps\
 Example:\
-`-br yes` -> `-broken`\
-`-unbrok false` -> `-broken`\
-`-ub` -> `-unbroken`
+`broken:true`
+`broken:false`
 
-# -alias
+# alias
 Does not need a value provided.\
 Including this parameter will allow you to get pinged for snaps across equipment upgrades.\
 For example if you do `-name Strength Ring -alias`, then you'll also get pinged for Powerful Ring and Ring of Contract.\
@@ -97,9 +94,9 @@ TODO: For example doing `-name Rune Boots -refine 12 -alias` will get you pings 
 You can check the [list of aliases here](https://github.com/theBowja/PoringWorldBot/blob/master/aliases.js). Make a github issue or message me in discord secretlyrice#5536 if a certain alias is not there.\
 Default exclude behavior: doesn't match you against aliased equipments\
 Example:\
-`-alias`
+`alias:true`
 
-# -category, -ca
+# category
 **Exact** string match\
 **One** of the following:
 * **Weapon, OffHand, Armor, Garment, Footgear, Accessory,**
@@ -110,10 +107,10 @@ Example:\
 
 Default exclude behavior: any category is matched\
 Examples:\
-`-ca accessory`\
-`-ca headweartail`
+`category:accessory`\
+`category:headweartail`
 
-# -pricehigher, -ph
+# pricehigher
 Enter an integer or a decimal number followed by an optional modifier\
 * **t** - multiplies the number by 1000
 * **m** - multiplies the number by 1000000
@@ -122,11 +119,11 @@ Enter an integer or a decimal number followed by an optional modifier\
 Notifies when price matches this number or higher; commas will be automatically stripped\
 Default excluded behavior: matches a snap at any price\
 Examples:\
-`-ph 1200000`\
-`-ph 1,200,000`\
-`-ph 1.2m`
+`pricehigher:1200000`\
+`pricehigher:1,200,000`\
+`pricehigher:1.2m`
 
-# -pricelower, -pl
+# pricelower
 Enter an integer or a decimal number followed by an optional modifier\
 * **t** - multiplies the number by 1000
 * **m** - multiplies the number by 1000000
@@ -135,32 +132,32 @@ Enter an integer or a decimal number followed by an optional modifier\
 Notifies when price matches this number or lower; commas will be automatically stripped\
 Default behavior: matches a snap at any price\
 Examples:\
-`-pl 2440000`\
-`-pl 2,440,000`\
-`-pl 2.44m`
+`pricelower:2440000`\
+`pricelower:2,440,000`\
+`pricelower:2.44m`
 
-# -stock, -st
+# stock
 Notifies when number of stock matches this number or higher\
 Default behavior: 1\
 Example:\
-`-st 2`
+`stock:2`
 
-# -buyer, -buyers, -bu
+# buyer
+DOES NOT WORK
 Notifies when number of buyers matches this number or higher; allows commas\
 Warning: the bot only checks buyers once when the snap first appears on poring.world. It will not check again later. I probably won't get around to fixing this anytime soon\
 default behavior: 0\
 Example:\
 `-bu 100`
 
-# -assign, -as, -for
+# assign
 Tag a **user** or a **role** in discord and assign this request to them\
-Do not tag your userself\
 Cannot assign to someone who's internal permission level is equal to or higher than yours\
 I recommend tagging roles over special mentions but in case you really need to... put 'everyone' and 'here' without the '@'\
 Default excluded behavior: request will be assigned to you\
 Examples:\
-`-assign @Lovyrn`\
-`-assign @Arch-snapping-squad`\
-`-assign everyone`
+`assign:@Lovyrn`\
+`assign:@Arch-snapping-squad`\
+`assign:@everyone`
 
 
