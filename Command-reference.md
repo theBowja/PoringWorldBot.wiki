@@ -1,7 +1,8 @@
 The page describes how you can summon the bot and what commands are available for you to use.
-Each command may or may not have additional required parameters. If it not specified, then the command doesn't have parameters. Every message you want the bot to hear must be prefixed by a summon string. The summon strings are: ["@PoringWorldBot ", "!pwb "]. The word after that will be the command. This will be one of the words listed in the table of contents. After that will be parameters to that command if it needs any. As such the format is "[summon string] [command] [parameters]".
 
-I will use the word "admin" throughout this page. This bot has an internal permission level system for users. Regular users have a permission level of 0. Admins have a permission level of 1 or higher. Blocked users have a permission level of -1 or lower. A user's permission level is only pertinent to the guild the user is in.
+This bot now uses slash commands. It will NOT respond to `!pwb`.
+
+I will use the word "admin" throughout this page. This refers to the following discord permissions: Administrator, Manage Server, Manage Channel, Manage Roles, Manage Messages.
 
 [SYNTAX KEY](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/command-line-syntax-key)
 
