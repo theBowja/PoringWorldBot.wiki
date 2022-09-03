@@ -5,88 +5,77 @@ I will use the word "admin" throughout this page. This bot has an internal permi
 
 [SYNTAX KEY](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/command-line-syntax-key)
 
-- [watch, listen](#watch-listen)
-- [alive, awake, up](#alive-awake-up)
-- [invite, invitelink](#invite-invitelink)
+- [watch](#watch)
+- [alive](#alive)
+- [invitelink](#invitelink)
 - [help](#help)
-- [pingmewhen, tagmewhen, tellmewhen](#pingmewhen-tagmewhen-tellmewhen)
-- [show, showme](#show-showme)
-- [delete, remove](#delete-remove)
-- [thanks, thank you](#thanks-thank-you)
+- [snaprequest](#snaprequest)
+- [show](#show)
+- [delete](#delete)
+- [deleteall](#deleteall)
 - [showhere](#showhere)
 - [unwatch](#unwatch)
 - [force, search, query](#force-search-query)
 - [permit](#permit)
 - [cleanupmembers](#cleanupmembers)
 
-# watch, listen
-Admin format: `!pwb watch [<limitedto>]`\
+# watch
+Admin format: `/watch`\
 This command can only be used by admins.
 It will starting listening to this channel for any of the listed commands. If you do not do this, then the bot will not respond to you.
-Optional parameter: an integer. restricts others from using the bot in this channel if their permission level is lower. for example: "!pwb watch 1" makes it so only
 
-# alive, awake, up
-Format: `!pwb alive`\
+# alive
+Format: `/alive`\
 Test if bot is still running. If it is running, then the bot will react to your message with a smiley face.
 
-# invite, invitelink
-Format: `!pwb invite`\
+# invitelink
+Format: `/invitelink`\
 Responds with the invite link for the bot.
 
 # help
-Format: `!pwb help [{misc|request|example}]`\
+UNIMPLEMENTED
+Format: `/help [{misc|request|example}]`\
 Gives the link to this page. Very helpful I know.
 
-# request
-Format: `!pwb request [-<parameter> <value>]...`\
+# snaprequest
+Format: `/snaprequest [-<option> <value>]...`\
 Base permission level: user  
 
 ping me when a snap owo
-Limited 6 to 
+Limited 18 snaprequests per user.
 Parameters: https://github.com/theBowja/PoringWorldBot/wiki/Parameters-for-adding-a-request
 
-# show, showme
-Admin format: `!pwb show {<@user>|<@role>|everyone|here}`\
-User format: `!pwb show`
+# show
+Admin format: `/show {<@user>|<@role>|everyone|here}`\
+User format: `/show`
 Lists all the requests a user has inputted into a channel
-Admin parameter: tagged user or role. lists all the requests that the tagged user or role has on this channel. example: "!pwb show @Lovyrn"
+Admin parameter: tagged user or role. lists all the requests that the tagged user or role has on this channel. example: "/show @Lovyrn"
 
-# delete, remove
-Format: `!pwb delete <reqid>`\
+# delete
+Format: `/delete <reqid>`\
 Deletes a request that the user has inputted into that channel
-Required parameter: request id. please use the "show" command first to find the id of the request you want to delete. admins can delete requests from those with lower permission level than they have.
+Required parameter: request id. please use the "/show" command first to find the id of the request you want to delete. admins can delete requests from those with lower permission level than they have.
 
-# thanks, thank you
-Format: `!pwb thanks`\
-no problem
-
-# showhere
-unimplemented
+# deleteall
+Format: `/deleteall`\
+Delete all snap requests that the user has inputted into that channel
 
 # unwatch
-Admin format: `!pwb unwatch`\
+Admin format: `/unwatch`\
 Permission level: admin  
 Removes this channel from the bot's watch list. This will also delete all the requests that have been made in this channel.
 
 # force, search, query
+UNIMPLEMENTED
 Admin format: `!pwb search <searchstring>`\
 Permission level: admin  
 Optional parameter: query string. 
 Example: "!pwb search morale 4"  
 Searches poring.world using the query string just like you would type in poring.world's search bar. Many snaps will go unnoticed by the bot if they have 0 buyers since poring.world only returns the top 40 popular snaps. Use this command to search for uncommon snaps and have the bot notify the relevant users. Please don't spam this every second.  
 
-# permit
-Admin format: `!pwb permit {<@user>|<@role>} <permissionlevel>`\
-Permission level: admin  
-Required parameter: tagged user  
-Required parameter: permission level  
-Changes the permission level of the tagged user. Cannot assign a permission level higher than your own.  
-Example: "!pwb permit @Lovyrn 1"  
-Response: react with
-
 # cleanupmembers
 Admin format: `!pwb cleanupmembers`
 Permission level: admin
 Removes the requests of any members that have left the guild.
 Do not spam this. It might take a while to finish.
-Example: "!pwb cleanupmembers"
+Example: "/cleanupmembers"
